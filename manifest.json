@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Estúdio de Bolso",
+  "short_name": "Estúdio",
+  "description": "Gravador multipista, mesa digital, editor, voz, batidas e instrumentos no celular.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1b2027",
+  "theme_color": "#252c36",
+  "categories": ["music", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Gravador multipista", "short_name": "Pistas", "url": "./index.html#pistas" },
+    { "name": "Voice Studio", "short_name": "Voz", "url": "./index.html#voz" }
+  ]
+}

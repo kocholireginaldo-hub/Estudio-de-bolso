@@ -1,0 +1,7 @@
+{
+  "appId": "br.com.seunome.estudiodebolso",
+  "appName": "Estúdio de Bolso",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#1b2027" }
+}
